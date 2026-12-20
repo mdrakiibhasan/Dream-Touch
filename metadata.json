@@ -1,0 +1,6 @@
+{
+  "name": "Dream Touch — Handcrafted Macrame & Jute Decor",
+  "description": "Artisanal Bangladeshi handmade macrame, jute, and home decor storefront featuring custom orders, wholesale inquiries, and direct Facebook Messenger ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
